@@ -24,8 +24,9 @@
                 <p class="mb-0">List data seluruh User</p>
             </div>
             <div>
-                <a href="{{ route('user.create') }}" class="btn btn-success text-white"><i
-                        class="far fa-question-circle me-1"></i> Tambah User</a>
+                <a href="{{ route('user.create') }}" class="btn btn-success text-white">
+                    <i class="far fa-question-circle me-1"></i> Tambah User
+                </a>
             </div>
         </div>
     </div>
@@ -45,6 +46,7 @@
                                     <th class="border-0">NAME</th>
                                     <th class="border-0">EMAIL</th>
                                     <th class="border-0">PASSWORD</th>
+                                    <th class="border-0">ROLE</th>
                                     <th class="border-0">ACTION</th>
                                 </tr>
                             </thead>
@@ -54,6 +56,7 @@
                                         <td>{{ $user->name }}</td>
                                         <td>{{ $user->email }}</td>
                                         <td style="max-width: 150px;" class="text-truncate">{{ $user->password }}</td>
+                                        <td>{{ $user->role }}</td>
                                         <td>
                                             <a href="{{ route('user.edit', $user->id) }}"
                                                 class="btn btn-sm btn-info">Edit</a>
